@@ -1,7 +1,12 @@
-# User stories:
 ***********************************
 ## Done for project part 4:
 ***********************************
+# Use cases: 
+case 1
+case 2
+case 7
+case 8
+# User stories:
 * US 01.01.01
 * US 01.02.01
 * US 01.03.01
@@ -27,6 +32,15 @@ MOOD HISTORY:
 ******************************
 ## Done for project part 5:
 ******************************
+# Use cases: 
+case 3
+case 4
+case 5
+case 6
+case 9
+case 10
+
+# User stories:
 MOOD FOLLOWING AND SHARING:
 * US 05.01.01
 * US 05.02.01
