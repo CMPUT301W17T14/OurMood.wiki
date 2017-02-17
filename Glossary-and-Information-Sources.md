@@ -1,4 +1,4 @@
-Glossary for ourMood:
+#Glossary for ourMood:
 •	Participant: A person who wants to use the ourMood APP.
 •	Mood: A temporary state of mind or feeling. The Moody application defines a mood that user can enter a personal feeling at a specific time. As required, mood must have a feeling and a date. A photo, a message, or location are optional. Users can add if they want.
 •	Text content: A message can be added to a mood. This is optional Restricted to 20 characters or 3 words.
