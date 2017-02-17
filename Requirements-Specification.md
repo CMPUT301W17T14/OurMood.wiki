@@ -1,5 +1,5 @@
 # User cases:
-Use case 1
+# Use case 1
 
 	Use case name:	View following participants' mood events
 	Participating Actors:	Participant
@@ -11,7 +11,7 @@ Use case 1
 	Base Flow:
 		1. System display all following participants' mood events.
 
-Use case 2
+# Use case 2
 
 	use case name: 		View detail of a particular mood event
 	Participating Actors:	Participant
@@ -112,7 +112,7 @@ Basic Flow:
   6. User submits a photograph.
 
 
-Use Case 8: Profile
+# Use Case 8: Profile
 
 Participating Actors: User
 Goal: User can view, edit and search mood history, and add new mood event
@@ -131,7 +131,7 @@ Basic Flow:
 3.	User click on the list of mood history, mood is edited.
 
 
-Use Case 9: Search New Friends
+# Use Case 9: Search New Friends
 
 Participating Actors: User
 Goal: User want to follow a new friend.
@@ -144,7 +144,7 @@ Basic Flow:
 2.	User click add new friend button.
 
 
-Use Case 10:  New Follower
+# Use Case 10:  New Follower
 
 Participating Actors: User
 Goal: User want to accept an invitation
