@@ -93,7 +93,7 @@ Postcondition: On success, see a map of the most recent mood event of every par
 Base Flow:
 		1. user click on back return to last activity
 
-Use Case 7 Add mood event
+# Use Case 7 Add mood event
 
 Participating Actors: User
 Goal: User adds a new mood event to the mood history.
