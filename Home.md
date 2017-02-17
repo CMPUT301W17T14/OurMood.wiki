@@ -15,6 +15,20 @@ Use case 1
 	Base Flow:
 		1. System display all following participants' mood events.
 
+Use case 2
+
+	use case name: 		View detail of a particular mood event
+	Participating Actors:	Participant
+	Goal:			View detail of a particular mood event
+	Trigger:		Click on a particular mood
+	Precondition:		User is viewing following participants' mood 
+	Post-condition:		Display detail of mood
+
+	Base Flow:
+		1. user click on a particular mood event on the viewing page
+		2. system display the detail.
+
+
 
 
 # User stories:
