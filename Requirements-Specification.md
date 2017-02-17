@@ -92,3 +92,66 @@ Postcondition: On success, see a map of the most recent mood event of every par
 
 Base Flow:
 		1. user click on back return to last activity
+
+Use Case 7 Add mood event
+
+Participating Actors: User
+Goal: User adds a new mood event to the mood history.
+Trigger: User chooses the Add option
+Precondition: User want to add his/her moods
+Postcondition:
+On success,1)The new moods event uploads to the server
+               2)Mood history updated
+               3)Other user who follows can see this mood event.
+Basic Flow:
+  1. User chooses an emotional states.
+  2. User submits an optional trigger.
+  3. User submits an optional social situation.
+  4 . User chooses Reason option.
+  5. User submits a brief textual explanation (no more than 20 characters or 3words).
+  6. User submits a photograph.
+
+
+Use Case 8: Profile
+
+Participating Actors: User
+Goal: User can view, edit and search mood history, and add new mood event
+Trigger: User chooses the profile option.
+Precondition: User wants to view/search/edit his/her moods.
+Postcondition:
+1)	User want to add a new mood:
+On success, user jump to AddMoodEvent.
+2)	User wants to search mood history:
+On success, user can get the right mood event.
+3)	User wants to edit mood history:
+On success, the mood event is edited.
+Basic Flow:
+1.	User click add new mood button, jump to AddMoodEvent.
+2.	User search for mood/state/text, show the right mood event.
+3.	User click on the list of mood history, mood is edited.
+
+
+Use Case 9: Search New Friends
+
+Participating Actors: User
+Goal: User want to follow a new friend.
+Trigger: User chooses the  SearchNewFriends option
+Precondition: User want to follow a new friend
+Postcondition:
+On success, the other user will get a invitation.
+Basic Flow:
+1.	User search for a friend
+2.	User click add new friend button.
+
+
+Use Case 10:  New Follower
+
+Participating Actors: User
+Goal: User want to accept an invitation
+Trigger:  User receive a invitation.
+Precondition: User want to add a new friend
+Postcondition:
+On success, the user is followed.
+Basic Flow:
+1.	User click accept button.
+
