@@ -330,7 +330,7 @@ Use Case 12: New Follower
 | Related Use Case | 05.04.01 |
 
 
-Use Case 11: Filter Mood History
+Use Case 13: Filter Mood History
 
 | Name | Filter Mood History |
 | --- | --- |
