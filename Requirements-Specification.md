@@ -232,8 +232,7 @@ Use Case 16: View Mood Event
 |Post-condition| show mood event list|
 | Basic Flow | 1. User click profile 2. User can click one mood event to see details and back |
 | Exceptions |	Internet connection error|
-|Related Use Cases | 03.01.01 |
-
+|Related Use Cases | 04.01.01 |
 
 
 
