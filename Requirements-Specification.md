@@ -153,7 +153,7 @@ Basic Flow:
 
 
 
-01.01. Sign up
+case 1:
 
 | Name | Sign up |
 | --- | --- |
@@ -165,7 +165,7 @@ Basic Flow:
 | Basic Flow | 1. User enters unique username  \2. User clicks signup button\3. User enter in the Home page  |
 
 
-
+case:2
 | Name | Sign in |
 | --- | --- |
 | Primary Actor | User |
@@ -175,7 +175,7 @@ Basic Flow:
 | Post-condition | User can enter the app from Home page |
 | Basic Flow | 1. User enters username \2. User enters the Home page  |
 
-
+case: 3
 | Name | Sign Out |
 | --- | --- |
 | Primary Actor | User |
@@ -185,7 +185,7 @@ Basic Flow:
 | Post-condition | User can sign out the app from app |
 | Basic Flow | 1. User enters username / 2. user click the sign out button /2. User enters to the Home page|
 
-
+case 4:
 | Name | View following participants' mood events |
 | --- | --- |
 | Primary Actor | User |
@@ -194,6 +194,20 @@ Basic Flow:
 | Pre-condition | 1.User should have validated account 2.User must have logged in the account 3.User must follow other users |
 | Post-condition | User can view all other followers' mood |
 | Basic Flow | 1. User touch the screen / 2. user view the other users' moods |
+
+
+	
+case 5:
+| Name | View following participants' mood events |
+| --- | --- |
+| Primary Actor | User |
+| Goal | Allow user to View detail of a particular mood event  |
+| Trigger | touch the specific mood on screen |
+| Pre-condition | 1.User should have validated account 2.User must have logged in the account 3.User must follow other users 4. Other users must post their own moods |
+| Post-condition | User can view the detail of other followers' mood |
+| Basic Flow | 1. User choose the specific mood / 2. user clicks the specific mood on screen |
+
+
 
 
 
