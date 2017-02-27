@@ -2,13 +2,13 @@
 # Use case 1
 
 	|Use case name|	View following participants' mood events|
-	|Participating Actors|	Participant|
-	|Goal|			View following participant mood events|
-	|Trigger|		After logging successfully|
-	|Precondition|		User have a unique account|
-	|Post-condition|		Following participants' mood events displayed|
+	|Participating Actors|Participant|
+	|Goal|View following participant mood events|
+	|Trigger|After logging successfully|
+	|Precondition|User have a unique account|
+	|Post-condition|Following participants' mood events displayed|
 
-	|Base Flow|        1. System display all following participants' mood events.|
+	|Base Flow|1. System display all following participants' mood events.|
 
 # Use case 2
 
