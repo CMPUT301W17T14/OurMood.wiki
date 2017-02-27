@@ -234,7 +234,7 @@ Use Case 10: New Follower
 | Post-condition | User accept the other to follow |
 | Basic Flow | 	1. Another user requests to follow 2. After accepting, can back to main page |
 | Exceptions | Internet connection error |
-| Related US |  |
+| Related Use Case |  |
 
 
 
