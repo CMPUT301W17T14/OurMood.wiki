@@ -193,7 +193,9 @@ Basic Flow:
 | Trigger | touch the screen to display the moods |
 | Pre-condition | 1.User should have validated account 2.User must have logged in the account 3.User must follow other users |
 | Post-condition | User can view all other followers' mood |
-| Basic Flow | 1. User touch the screen / 2. user click the sign out button |
+| Basic Flow | 1. User touch the screen / 2. user view the other users' moods |
+
+
 
 
 Use Case 10: New Follower
