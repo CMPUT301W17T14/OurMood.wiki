@@ -25,19 +25,14 @@
 		2. system display the detail.
 
 #Use case 3 Mood Events Map 
-Use Case Name: Mood Events Map
- 
-Participating Actors: participant
- 
-Goal: participant can see other people emotional states and user name in map
- 
-Trigger: participant chooses the map bottom
- 
-Precondition: provide filtered mood following list
- 
-Postcondition: On success, see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).
+        Use Case Name: Mood Events Map
+        Participating Actors: participant
+        Goal: participant can see other people emotional states and user name in map
+        Trigger: participant chooses the map bottom
+        Precondition: provide filtered mood following list
+        Postcondition: On success, see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).
 
-Base Flow:
+        Base Flow:
 		1. user click on back return to last activity
 
 
