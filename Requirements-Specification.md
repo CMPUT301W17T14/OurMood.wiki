@@ -95,15 +95,7 @@ Trigger: User chooses the Add option
 Precondition: User want to add his/her moods
 Postcondition:
 On success,1)The new moods event uploads to the server+---------------+---------------+--------------------+
-| Fruit         | Price         | Advantages         |
-+===============+===============+====================+
-| Bananas       | first line\   | first line\        |
-|               | next line     | next line          |
-+---------------+---------------+--------------------+
-| Bananas       | first line\   | first line\        |
-|               | next line     | next line          |
-+---------------+---------------+--------------------+
-               2)Mood history updated
+
                3)Other user who follows can see this mood event.
 Basic Flow:
   1. User chooses an emotional states.
@@ -157,9 +149,9 @@ On success, the user is followed.
 Basic Flow:
 1.	User click accept button.
 
-01.01
+01.01. Sign up
 
-| Command | Description |
+| Name | Sign up |
 | --- | --- |
 | Primary Actor | User |
 | Goal | Allow user to create account  |
@@ -168,4 +160,13 @@ Basic Flow:
 | Post-condition | User account created |
 | Basic Flow | 1. User enters unique username \2. User clicks signup button\3. User taken directly to homepage with new profile  |
 | Version related | User account created |
+
+
+
+
+
+
+
+
+
 
