@@ -176,6 +176,7 @@ Basic Flow:
 | Basic Flow | 1. User enters username \2. User enters the Home page  |
 
 Use Case 10: New Follower
+
 | Name | New Follower |
 | --- | --- |
 | Primary Actor | User |
