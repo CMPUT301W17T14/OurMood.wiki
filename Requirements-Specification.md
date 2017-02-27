@@ -177,7 +177,7 @@ Use Case 12: New Follower
 | Post-condition | User accept the other to follow |
 | Basic Flow | 	1. Another user requests to follow 2. After accepting, can back to main page |
 | Exceptions | Internet connection error |
-| Related Use Case | 05.04.01 |
+| Related Use Case | 05.04.01, 05.02.01 |
 
 
 Use Case 13: Filter Mood History
