@@ -175,6 +175,27 @@ Basic Flow:
 | Post-condition | User can enter the app from Home page |
 | Basic Flow | 1. User enters username \2. User enters the Home page  |
 
+
+| Name | Sign Out |
+| --- | --- |
+| Primary Actor | User |
+| Goal | Allow user to log out account  |
+| Trigger | Click the button to allow user to log out account |
+| Pre-condition | User should have validated account and User must have logged in the account  |
+| Post-condition | User can sign out the app from app |
+| Basic Flow | 1. User enters username / 2. user click the sign out button /2. User enters to the Home page|
+
+
+| Name | View following participants' mood events |
+| --- | --- |
+| Primary Actor | User |
+| Goal | Allow user to view been followed users' mood events  |
+| Trigger | touch the screen to display the moods |
+| Pre-condition | 1.User should have validated account 2.User must have logged in the account 3.User must follow other users |
+| Post-condition | User can view all other followers' mood |
+| Basic Flow | 1. User touch the screen / 2. user click the sign out button |
+
+
 Use Case 10: New Follower
 
 | Name | New Follower |
