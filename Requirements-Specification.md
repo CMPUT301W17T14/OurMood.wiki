@@ -244,6 +244,24 @@ case 7:
 
 
 
+case 8:
+
+| Name | Select Your Location |
+| --- | --- |
+| Primary Actor | User |
+| Goal | Allow user to see own location and select the correct location |
+| Trigger | choose adding location when post new mood |
+| Pre-condition | 1.User should post new mood/ 2.User must have logged in the account /3. user should choose add location |
+| Post-condition | User post mood with own location |
+| Basic Flow | 1.  user is on the process of posting mood /2. user click the location button to get a position data /3. user add the location data on the mood /4. user post the mood with location |
+| Exceptions | map app cannot be used|
+
+
+
+
+
+
+
 Use Case 8: Add Mood Event
 
 |Name | Add Mood Event |
