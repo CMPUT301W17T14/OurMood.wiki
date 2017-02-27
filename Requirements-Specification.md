@@ -224,6 +224,28 @@ case 6:
 | Basic Flow | 1. User choose the specific mood / 2. user clicks the specific mood on screen 3. user clicks the "convert yo map" button to see other users' moods on map. |
 
 
+
+|Name | Add Mood Event |
+| --- | --- |
+|Primary Actor | User |
+|Goal |Allow user to start creating a new mood|
+|Trigger | Click on the Add Mood button|
+|Pre-condition | User successfully login |
+|Post-condition| New mood event shows up on the top of the moods' list|
+| Basic Flow | 1. User presses "Add Mood" button 
+2. User is taken to the add mood event
+3. User selects mood drop-down and picks preselected moods
+4. User selects Trigger textView and enters their text
+5. User selects social situation drop-down and selects preselected situations
+6. User chooses to enter picture for their mood
+7. User chooses to add their current location
+8. User presses checkmark at top of page
+9. App takes user back to homepage|
+| Exceptions |	Internet connection error|
+|Related Use Cases | |
+
+
+
 Use Case 9: Search New Friends
 
 | Name | Search New Friends |
@@ -251,7 +273,6 @@ Use Case 10: New Follower
 | Basic Flow | 	1. Another user requests to follow 2. After accepting, can back to main page |
 | Exceptions | Internet connection error |
 | Related Use Case |  |
-
 
 
 
