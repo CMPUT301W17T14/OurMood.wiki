@@ -151,8 +151,6 @@ Basic Flow:
 
 
 
-
-
 case 1:
 
 | Name | Sign up |
@@ -163,7 +161,7 @@ case 1:
 | Pre-condition | User should have a unique name  |
 | Post-condition | User account created |
 | Basic Flow | 1. User enters unique username  \2. User clicks signup button\3. User enter in the Home page  |
-
+| Exceptions | account name is occupied by other person |
 
  case:2
 
@@ -175,6 +173,7 @@ case 1:
 | Pre-condition | User should have validated account  |
 | Post-condition | User can enter the app from Home page |
 | Basic Flow | 1. User enters username \2. User enters the Home page  |
+| Exceptions | user name is invalided |
 
 case: 3
 
@@ -186,6 +185,7 @@ case: 3
 | Pre-condition | User should have validated account and User must have logged in the account  |
 | Post-condition | User can sign out the app from app |
 | Basic Flow | 1. User enters username / 2. user click the sign out button /2. User enters to the Home page|
+| Exceptions | no internet connection |
 
 case 4:
 
@@ -197,12 +197,11 @@ case 4:
 | Pre-condition | 1.User should have validated account 2.User must have logged in the account 3.User must follow other users |
 | Post-condition | User can view all other followers' mood |
 | Basic Flow | 1. User touch the screen / 2. user view the other users' moods |
+| Exceptions | Internet connection error |
 
-
-	
 case 5:
 
-| Name | View following participants' mood events |
+| Name | detail of a particular mood event |
 | --- | --- |
 | Primary Actor | User |
 | Goal | Allow user to View detail of a particular mood event  |
@@ -210,6 +209,7 @@ case 5:
 | Pre-condition | 1.User should have validated account 2.User must have logged in the account 3.User must follow other users 4. Other users must post their own moods |
 | Post-condition | User can view the detail of other followers' mood |
 | Basic Flow | 1. User choose the specific mood / 2. user clicks the specific mood on screen |
+| Exceptions | Internet connection error |
 
 
 case 6:
@@ -222,6 +222,26 @@ case 6:
 | Pre-condition | 1.User should have validated account 2.User must have logged in the account 3.User must follow other users 4. Other users must post their own moods |
 | Post-condition | User can view other followers' mood on map |
 | Basic Flow | 1. User choose the specific mood / 2. user clicks the specific mood on screen 3. user clicks the "convert yo map" button to see other users' moods on map. |
+| Exceptions | Internet connection error |
+
+
+
+
+
+
+
+case 7:
+
+| Name | Mood Events Nearby |
+| --- | --- |
+| Primary Actor | User |
+| Goal | Allow user to see other people emotional states near by |
+| Trigger | click the "near by" button |
+| Pre-condition | 1.User should have validated account 2.User must have logged in the account 3. Other users must post their own moods |
+| Post-condition | User can view other followers' mood within 5 km of user's current location |
+| Basic Flow | 1.  user clicks the "near by" button /2. user see other users' moods near by. |
+| Exceptions | Internet connection error |
+
 
 
 Use Case 8: Add Mood Event
