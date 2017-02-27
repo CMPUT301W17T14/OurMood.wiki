@@ -330,6 +330,19 @@ Use Case 12: New Follower
 | Related Use Case | 05.04.01 |
 
 
+Use Case 11: Filter Mood History
+
+| Name | Filter Mood History |
+| --- | --- |
+| Primary Actor | User |
+| Goal | User can filter mood history  |
+| Trigger | Click filter button |
+| Pre-condition | User successfully login |
+| Post-condition | Shows filtered results |
+| Basic Flow | 1. User click filter button 2. Shows a list order by different filter methods 3. User can click one of mood event to see details |
+| Exceptions | Internet connection error |
+| US covering | 04.02.01, 04.03.01, 04.04.01|
+
 
 
 
