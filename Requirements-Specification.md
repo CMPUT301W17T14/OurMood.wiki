@@ -63,7 +63,7 @@ case 5:
 | Post-condition | User can view the detail of other followers' mood |
 | Basic Flow | 1. User choose the specific mood / 2. user clicks the specific mood on screen |
 | Exceptions | Internet connection error |
-| Related Version | US 01.03.01 |
+| Related Version | US 01.04.01 |
 
 case 6:
 
@@ -147,7 +147,7 @@ Use Case 10: Add Mood Event
 |Post-condition| New mood event shows up on the top of the moods' list|
 | Basic Flow | 1. User presses "Add Mood" button 2. User is taken to the add mood event 3. User selects mood drop-down and picks preselected moods 4. User selects Trigger textView and enters their text 5. User selects social situation drop-down and selects preselected situations 6. User chooses to enter picture for their mood 7. User chooses to add their current location 8. User presses checkmark at top of page 9. App takes user back to homepage|
 | Exceptions |	Internet connection error|
-|Related Use Cases | US 05.01.01|
+|Related Use Cases | US 01.01.01 &02.01.01&02.02.01&02.04.01|
 
 
 
