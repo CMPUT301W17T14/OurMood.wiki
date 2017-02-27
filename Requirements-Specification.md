@@ -226,7 +226,7 @@ case 6:
 | Post-condition | User can view other followers' mood on map |
 | Basic Flow | 1. User choose the specific mood / 2. user clicks the specific mood on screen 3. user clicks the "convert yo map" button to see other users' moods on map. |
 | Exceptions | Internet connection error |
-| Related Version | US 04.01.01 |
+| Related Version | US 06.04.01 |
 
 
 
@@ -246,7 +246,7 @@ case 7:
 | Post-condition | User can view other followers' mood within 5 km of user's current location |
 | Basic Flow | 1.  user clicks the "near by" button /2. user see other users' moods near by. |
 | Exceptions | Internet connection error |
-| Related Version | US 04.02.01 |
+| Related Version | US 06.03.01 |
 
 
 case 8:
@@ -260,7 +260,7 @@ case 8:
 | Post-condition | User post mood with own location |
 | Basic Flow | 1.  user is on the process of posting mood /2. user click the location button to get a position data /3. user add the location data on the mood /4. user post the mood with location |
 | Exceptions | map app cannot be used|
-| Related Version | US 04.01.01 |
+| Related Version | US 06.01.01 |
 
 
 
@@ -276,7 +276,7 @@ case 9:
 | Post-condition | User view own moods on map |
 | Basic Flow | 1.  user click the profile button and enter profile page /2. user click the "convert to map" button. /3. user view own moods on map |
 | Exceptions | map app cannot be used, internet connection error|
-| Related Version | US 04.04.01 |
+| Related Version | US 06.02.01 |
 
 
 
