@@ -221,6 +221,19 @@ Use Case 15: Edit Mood Event
 |Related Use Cases | 01.06.01 |
 
 
+Use Case 16: View Mood Event
+ 
+|Name | View Mood Event |
+| --- | --- |
+|Primary Actor | User |
+|Goal | user can view a mood event |
+|Trigger | click profile button|
+|Pre-condition | User login |
+|Post-condition| show mood event list|
+| Basic Flow | 1. User click profile 2. User can click one mood event to see details and back |
+| Exceptions |	Internet connection error|
+|Related Use Cases | 03.01.01 |
+
 
 
 
