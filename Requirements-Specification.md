@@ -217,7 +217,9 @@ Use Case 9: Search New Friends
 | Trigger | Click Add New Friend button |
 | Pre-condition | User chooses the SearchNewFriends option  |
 | Post-condition | Request sent to selected user. On success, the other user will get a invitation |
-| Basic Flow | 	1. User search for a friend /n 2. User click add new friend button /n 3. If accept, user can receives followed user's mood events |
+| Basic Flow | 	1. User search for a friend 
+                2. User click add new friend button 
+                3. If accept, user can receives followed user's mood events |
 | Exceptions | Internet connection error |
 | Related Use Case |  |
 
@@ -232,7 +234,8 @@ Use Case 10: New Follower
 | Trigger | Click accept button |
 | Pre-condition | receive request from other user  |
 | Post-condition | User accept the other to follow |
-| Basic Flow | 	1. Another user requests to follow /n 2. After accepting, can back to main page |
+| Basic Flow | 	1. Another user requests to follow 
+                2. After accepting, can back to main page |
 | Exceptions | Internet connection error |
 | Related US |  |
 
