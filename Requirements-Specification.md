@@ -208,7 +208,18 @@ case 5:
 | Basic Flow | 1. User choose the specific mood / 2. user clicks the specific mood on screen |
 
 
+Use Case 9: Search New Friends
 
+| Name | Search New Friends |
+| --- | --- |
+| Primary Actor | User |
+| Goal | User can send follow request to other users |
+| Trigger | Click Add New Friend button |
+| Pre-condition | User chooses the SearchNewFriends option  |
+| Post-condition | Request sent to selected user. On success, the other user will get a invitation |
+| Basic Flow | 	1. User search for a friend \2. User click add new friend button \3. If accept, user can receives followed user's mood events |
+| Exceptions | Internet connection error |
+| Related Use Case |  |
 
 
 
