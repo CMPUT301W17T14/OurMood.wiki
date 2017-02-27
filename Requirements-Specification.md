@@ -208,6 +208,17 @@ case 5:
 | Basic Flow | 1. User choose the specific mood / 2. user clicks the specific mood on screen |
 
 
+case 6:
+| Name | Mood Events Map |
+| --- | --- |
+| Primary Actor | User |
+| Goal | Allow user to see other people emotional states and user name in map  |
+| Trigger | click the "convert to map" button |
+| Pre-condition | 1.User should have validated account 2.User must have logged in the account 3.User must follow other users 4. Other users must post their own moods |
+| Post-condition | User can view other followers' mood on map |
+| Basic Flow | 1. User choose the specific mood / 2. user clicks the specific mood on screen 3. user clicks the "convert yo map" button to see other users' moods on map. |
+
+
 Use Case 9: Search New Friends
 
 | Name | Search New Friends |
