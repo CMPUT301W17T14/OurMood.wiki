@@ -149,6 +149,10 @@ On success, the user is followed.
 Basic Flow:
 1.	User click accept button.
 
+
+
+
+
 01.01. Sign up
 
 | Name | Sign up |
@@ -156,10 +160,27 @@ Basic Flow:
 | Primary Actor | User |
 | Goal | Allow user to create account  |
 | Trigger | Click the button to allow user to create account |
-| Pre-condition | User should have a unique email and name  |
+| Pre-condition | User should have a unique name  |
 | Post-condition | User account created |
-| Basic Flow | 1. User enters unique username \2. User clicks signup button\3. User taken directly to homepage with new profile  |
-| Version related | User account created |
+| Basic Flow | 1. User enters unique username  \2. User clicks signup button\3. User enter in the Home page  |
+
+
+
+| Name | Sign in |
+| --- | --- |
+| Primary Actor | User |
+| Goal | Allow user to log in account  |
+| Trigger | Click the button to allow user to log in account |
+| Pre-condition | User should have validated account  |
+| Post-condition | User can enter the app from Home page |
+| Basic Flow | 1. User enters username \2. User enters the Home page  |
+
+
+
+
+
+
+
 
 
 
