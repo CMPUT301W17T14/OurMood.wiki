@@ -165,7 +165,8 @@ case 1:
 | Basic Flow | 1. User enters unique username  \2. User clicks signup button\3. User enter in the Home page  |
 
 
-case:2
+ case:2
+
 | Name | Sign in |
 | --- | --- |
 | Primary Actor | User |
@@ -176,6 +177,7 @@ case:2
 | Basic Flow | 1. User enters username \2. User enters the Home page  |
 
 case: 3
+
 | Name | Sign Out |
 | --- | --- |
 | Primary Actor | User |
@@ -186,6 +188,7 @@ case: 3
 | Basic Flow | 1. User enters username / 2. user click the sign out button /2. User enters to the Home page|
 
 case 4:
+
 | Name | View following participants' mood events |
 | --- | --- |
 | Primary Actor | User |
@@ -198,6 +201,7 @@ case 4:
 
 	
 case 5:
+
 | Name | View following participants' mood events |
 | --- | --- |
 | Primary Actor | User |
@@ -209,6 +213,7 @@ case 5:
 
 
 case 6:
+
 | Name | Mood Events Map |
 | --- | --- |
 | Primary Actor | User |
