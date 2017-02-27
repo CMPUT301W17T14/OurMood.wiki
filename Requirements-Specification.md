@@ -150,7 +150,6 @@ Basic Flow:
 1.	User click accept button.
 
 
-
 case 1:
 
 | Name | Sign up |
@@ -162,6 +161,7 @@ case 1:
 | Post-condition | User account created |
 | Basic Flow | 1. User enters unique username  \2. User clicks signup button\3. User enter in the Home page  |
 | Exceptions | account name is occupied by other person |
+| Related Version | US 03.01.01 |
 
  case:2
 
@@ -174,6 +174,7 @@ case 1:
 | Post-condition | User can enter the app from Home page |
 | Basic Flow | 1. User enters username \2. User enters the Home page  |
 | Exceptions | user name is invalided |
+| Related Version | US 03.01.01 |
 
 case: 3
 
@@ -186,6 +187,7 @@ case: 3
 | Post-condition | User can sign out the app from app |
 | Basic Flow | 1. User enters username / 2. user click the sign out button /2. User enters to the Home page|
 | Exceptions | no internet connection |
+| Related Version | US 03.01.01 |
 
 case 4:
 
@@ -198,6 +200,7 @@ case 4:
 | Post-condition | User can view all other followers' mood |
 | Basic Flow | 1. User touch the screen / 2. user view the other users' moods |
 | Exceptions | Internet connection error |
+| Related Version | US 01.02.01 |
 
 case 5:
 
@@ -210,7 +213,7 @@ case 5:
 | Post-condition | User can view the detail of other followers' mood |
 | Basic Flow | 1. User choose the specific mood / 2. user clicks the specific mood on screen |
 | Exceptions | Internet connection error |
-
+| Related Version | US 01.03.01 |
 
 case 6:
 
@@ -223,6 +226,8 @@ case 6:
 | Post-condition | User can view other followers' mood on map |
 | Basic Flow | 1. User choose the specific mood / 2. user clicks the specific mood on screen 3. user clicks the "convert yo map" button to see other users' moods on map. |
 | Exceptions | Internet connection error |
+| Related Version | US 04.01.01 |
+
 
 
 
@@ -241,7 +246,7 @@ case 7:
 | Post-condition | User can view other followers' mood within 5 km of user's current location |
 | Basic Flow | 1.  user clicks the "near by" button /2. user see other users' moods near by. |
 | Exceptions | Internet connection error |
-
+| Related Version | US 04.02.01 |
 
 
 case 8:
@@ -255,50 +260,48 @@ case 8:
 | Post-condition | User post mood with own location |
 | Basic Flow | 1.  user is on the process of posting mood /2. user click the location button to get a position data /3. user add the location data on the mood /4. user post the mood with location |
 | Exceptions | map app cannot be used|
+| Related Version | US 04.01.01 |
 
 
 
-Use Case 6: Add Mood Event
+
+case 9:
+
+| Name | My Mood Events Map |
+| --- | --- |
+| Primary Actor | User |
+| Goal | Allow user to see see own emotional states in map |
+| Trigger | click "convert to map" bottom in profile page|
+| Pre-condition | 1.User should post mood before / 2.User must have logged in the account /3. user should be in profile page  |
+| Post-condition | User view own moods on map |
+| Basic Flow | 1.  user click the profile button and enter profile page /2. user click the "convert to map" button. /3. user view own moods on map |
+| Exceptions | map app cannot be used, internet connection error|
+| Related Version | US 04.04.01 |
+
+
+
+
+
+
+
+
+
+Use Case 10: Add Mood Event
 
 |Name | Add Mood Event |
 | --- | --- |
 |Primary Actor | User |
-|Goal | user can add a new mood|
-|Trigger | Click on the Add Mood Event button|
-|Pre-condition | User login |
-|Post-condition| New mood event add to the mood event list|
-| Basic Flow | 1. User click Add Mood Event button 2. User is taken to the add mood event 3. User selects mood 4. User selects Trigger textView and enters their text 5. User selects social situation 6. User chooses picture for mood 7. User can add their current location 8. user can back to homepage|
+|Goal |Allow user to start creating a new mood|
+|Trigger | Click on the Add Mood button|
+|Pre-condition | User successfully login |
+|Post-condition| New mood event shows up on the top of the moods' list|
+| Basic Flow | 1. User presses "Add Mood" button 2. User is taken to the add mood event 3. User selects mood drop-down and picks preselected moods 4. User selects Trigger textView and enters their text 5. User selects social situation drop-down and selects preselected situations 6. User chooses to enter picture for their mood 7. User chooses to add their current location 8. User presses checkmark at top of page 9. App takes user back to homepage|
 | Exceptions |	Internet connection error|
-|Related Use Cases | |
-
-Use Case 7: Edit Mood Event
-
-|Name | Edit Mood Event |
-| --- | --- |
-|Primary Actor | User |
-|Goal | user can edit a mood event |
-|Trigger | Click on one of mood event in the list|
-|Pre-condition | User login |
-|Post-condition| Save edited mood event|
-| Basic Flow | 1. User click one of mood event in the list 2. User can edit mood event for mood, Trigger, social situation, picture, location 3. user can click save button and then back |
-| Exceptions |	Internet connection error|
-|Related Use Cases | |
-
-Use Case 8: Delete Mood Event
-
-|Name | Delete Mood Event |
-| --- | --- |
-|Primary Actor | User |
-|Goal | user can delete a mood event |
-|Trigger | Click on one of mood event in the list|
-|Pre-condition | User login |
-|Post-condition| Delete the selected mood event|
-| Basic Flow | 1. User click one of mood event in the list 2. User can delete mood event by click delete button and then back |
-| Exceptions |	Internet connection error|
-|Related Use Cases | |
+|Related Use Cases | US 05.01.01|
 
 
-Use Case 9: Search New Friends
+
+Use Case 11: Search New Friends
 
 | Name | Search New Friends |
 | --- | --- |
@@ -309,11 +312,11 @@ Use Case 9: Search New Friends
 | Post-condition | Request sent to selected user. On success, the other user will get a invitation |
 | Basic Flow | 	1. User search for a friend 2. User click add new friend button 3. If accept, user can receives followed user's mood events |
 | Exceptions | Internet connection error |
-| Related Use Case |  |
+| Related Use Case | 05.03.01 |
 
 
 
-Use Case 10: New Follower
+Use Case 12: New Follower
 
 | Name | New Follower |
 | --- | --- |
@@ -324,7 +327,20 @@ Use Case 10: New Follower
 | Post-condition | User accept the other to follow |
 | Basic Flow | 	1. Another user requests to follow 2. After accepting, can back to main page |
 | Exceptions | Internet connection error |
-| Related Use Case |  |
+| Related Use Case | 05.04.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
