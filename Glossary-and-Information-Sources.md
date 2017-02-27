@@ -1,21 +1,14 @@
 #Glossary for ourMood:
 •	Participant: A person who wants to use the ourMood APP.
 •	Mood: A temporary state of mind or feeling. The Moody application defines a mood that user can enter a personal feeling at a specific time. As required, mood must have a feeling and a date. A photo, a message, or location are optional. Users can add if they want.
-•	Text content: A message can be added to a mood. This is optional Restricted to 20 characters or 3 words.
-•	Text: a suggestion that allow user to enter the emotion.
-•	Send: a button that allow user to post his or her Mood
-•	Add Mood: user use this to post their own moods.
 •	Profile: A list of previous Moods that the user posted.
 •	Time: The time that users post their moods.
 •	Date: The date that users post their moods.
 •	Emotional State: A key word to represent the social situation, which is related to specific mood. This word is optional. 
 •	Search: a button that allow user enter the key words and search a specific mood.
-•	Back: this button allows user to back to 
 •	Followers: A person who follows another's posts on ourMood APP.
 •	Following Persons who is followed by user.
-•	Social Situation: The combination of all social factors that come into play at any one time[9]. Provides context on how many people are present during an emotional event and it is optional.
-•	Say something: A suggestion that allow users to enter some text.
-•	Add new mood: An activity that allows user to add new mood . 
+•	Social Situation: The combination of all social factors that come into play at any one time[9]. Provides context on how many people are present during an emotional event and it is optional. 
 •	Location: a word that show’s user’s current location..
 •	Picture: A picture that shows a user on the Moody application. 
 •	Username: A name is required from user to log in the system.
@@ -25,7 +18,6 @@
 •	Select location: A system that allows the users to enter the location to search near by users. 
 •	Search New Friend: a button that allows user to search the new friends.
 •	Convert to map: Get the search result and show them on map. 
-•	System Administrator: A person who has the primary power to manage and control the system.
 •	Feeling: Feelings are states of emotion in the Moody application. They consist of happiness, sadness, anger, confusion, disgust, fear, shame, and surprise.
 •	Emoji: A small picture or pictorial symbol that is used to show users emotion. 
 •	Near by : A function that allows users to search users’ emotion near to him or her.
