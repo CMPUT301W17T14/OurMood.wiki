@@ -94,9 +94,9 @@ Goal: User adds a new mood event to the mood history.
 Trigger: User chooses the Add option
 Precondition: User want to add his/her moods
 Postcondition:
-On success,1)The new moods event uploads to the server+---------------+---------------+--------------------+
-
-               3)Other user who follows can see this mood event.
+On success,1)The new moods event uploads to the server
+           2)
+           3)Other user who follows can see this mood event.
 Basic Flow:
   1. User chooses an emotional states.
   2. User submits an optional trigger.
