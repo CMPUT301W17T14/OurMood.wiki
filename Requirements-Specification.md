@@ -258,23 +258,44 @@ case 8:
 
 
 
-
-
-
-
-Use Case 8: Add Mood Event
+Use Case 6: Add Mood Event
 
 |Name | Add Mood Event |
 | --- | --- |
 |Primary Actor | User |
-|Goal |Allow user to start creating a new mood|
-|Trigger | Click on the Add Mood button|
-|Pre-condition | User successfully login |
-|Post-condition| New mood event shows up on the top of the moods' list|
-| Basic Flow | 1. User presses "Add Mood" button 2. User is taken to the add mood event 3. User selects mood drop-down and picks preselected moods 4. User selects Trigger textView and enters their text 5. User selects social situation drop-down and selects preselected situations 6. User chooses to enter picture for their mood 7. User chooses to add their current location 8. User presses checkmark at top of page 9. App takes user back to homepage|
+|Goal | user can add a new mood|
+|Trigger | Click on the Add Mood Event button|
+|Pre-condition | User login |
+|Post-condition| New mood event add to the mood event list|
+| Basic Flow | 1. User click Add Mood Event button 2. User is taken to the add mood event 3. User selects mood 4. User selects Trigger textView and enters their text 5. User selects social situation 6. User chooses picture for mood 7. User can add their current location 8. user can back to homepage|
 | Exceptions |	Internet connection error|
 |Related Use Cases | |
 
+Use Case 7: Edit Mood Event
+
+|Name | Edit Mood Event |
+| --- | --- |
+|Primary Actor | User |
+|Goal | user can edit a mood event |
+|Trigger | Click on one of mood event in the list|
+|Pre-condition | User login |
+|Post-condition| Save edited mood event|
+| Basic Flow | 1. User click one of mood event in the list 2. User can edit mood event for mood, Trigger, social situation, picture, location 3. user can click save button and then back |
+| Exceptions |	Internet connection error|
+|Related Use Cases | |
+
+Use Case 8: Delete Mood Event
+
+|Name | Delete Mood Event |
+| --- | --- |
+|Primary Actor | User |
+|Goal | user can delete a mood event |
+|Trigger | Click on one of mood event in the list|
+|Pre-condition | User login |
+|Post-condition| Delete the selected mood event|
+| Basic Flow | 1. User click one of mood event in the list 2. User can delete mood event by click delete button and then back |
+| Exceptions |	Internet connection error|
+|Related Use Cases | |
 
 
 Use Case 9: Search New Friends
