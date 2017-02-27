@@ -236,6 +236,30 @@ Use Case 16: View Mood Event
 
 
 
+Use Case 17: Like other users' mood
+ 
+|Name | Like other users' mood |
+| --- | --- |
+|Primary Actor | User |
+|Goal | user tries to show own love and like to other users' moods |
+|Trigger | click "like" button|
+|Pre-condition | 1.User must have logged in the account /2. user must can view other users moods /3.user should like other users' moods|
+|Post-condition| user post like on other users' moods|
+| Basic Flow | 1. User click specific mood it like  2. User click the "like" button |
+| Exceptions |	Internet connection error|
+|Related Use Cases | "wow" |
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
