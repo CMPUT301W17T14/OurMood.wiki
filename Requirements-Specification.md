@@ -175,8 +175,17 @@ Basic Flow:
 | Post-condition | User can enter the app from Home page |
 | Basic Flow | 1. User enters username \2. User enters the Home page  |
 
-
-
+Use Case 10: New Follower
+| Name | New Follower |
+| --- | --- |
+| Primary Actor | User |
+| Goal | User can accept an request from other users  |
+| Trigger | Click accept button |
+| Pre-condition | receive request from other user  |
+| Post-condition | User accept the other to follow |
+| Basic Flow | 	1. Another user requests to follow \2. After accepting, can back to main page |
+| Exceptions | Internet connection error |
+| Related US |  |
 
 
 
