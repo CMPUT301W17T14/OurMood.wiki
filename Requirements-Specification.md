@@ -344,6 +344,31 @@ Use Case 13: Filter Mood History
 | US covering | 04.02.01, 04.03.01, 04.04.01|
 
 
++Use Case 14: Add Mood Event
+ 
++|Name | Add Mood Event |
++| --- | --- |
++|Primary Actor | User |
++|Goal | user can add a new mood|
++|Trigger | Click on the Add Mood Event button|
++|Pre-condition | User login |
++|Post-condition| New mood event add to the mood event list|
++| Basic Flow | 1. User click Add Mood Event button 2. User is taken to the add mood event 3. User selects mood 4. User selects Trigger textView and enters their text 5. User selects social situation 6. User chooses picture for mood 7. User can add their current location 8. user can back to homepage|
++| Exceptions |	Internet connection error|
++|Related Use Cases | 01.05.01 |
+ 
++Use Case 15: Edit Mood Event
+ 
++|Name | Edit Mood Event |
++| --- | --- |
++|Primary Actor | User |
++|Goal | user can edit a mood event |
++|Trigger | Click on one of mood event in the list|
++|Pre-condition | User login |
++|Post-condition| Save edited mood event|
++| Basic Flow | 1. User click one of mood event in the list 2. User can edit mood event for mood, Trigger, social situation, picture, location 3. user can click save button and then back |
++| Exceptions |	Internet connection error|
++|Related Use Cases | 01.06.01 |
 
 
 
