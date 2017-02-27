@@ -10,3 +10,4 @@ Here is part2!
 2. [User Interface Mockup and Storyboard](https://github.com/CMPUT301W17T14/OurMood/wiki/User-Interface-Mockup-and-Storyboard)
 3. [Release Planning](https://github.com/CMPUT301W17T14/OurMood/wiki/Release-Planning)
 4. [Glossary and Information Sources](https://github.com/CMPUT301W17T14/OurMood/wiki/Glossary-and-Information-Sources)
+5. [UML](https://github.com/CMPUT301W17T14/OurMood/wiki/UML)
