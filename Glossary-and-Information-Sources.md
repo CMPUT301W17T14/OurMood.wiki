@@ -2,7 +2,7 @@
 * 	Participant: A person who wants to use the ourMood APP.
 * 	Mood: A temporary state of mind or feeling. The Moody application defines a mood that user can enter a personal feeling at a specific time. As required, mood must have a feeling and a date. A photo, a message, or location are optional. Users can add if they want.
 * 	Profile: A list of previous Moods that the user posted.
-* 	* Time: The time that users post their moods.
+* 	Time: The time that users post their moods.
 * 	Date: The date that users post their moods.
 * 	Emotional State: A key word to represent the social situation, which is related to specific mood. This word is optional. 
 * 	Search: a button that allow user enter the key words and search a specific mood.
