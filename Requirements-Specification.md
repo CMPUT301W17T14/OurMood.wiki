@@ -1,6 +1,6 @@
 Use Cases
 
-case 1:
+case 1: Sign Up
 
 | Name | Sign up |
 | --- | --- |
@@ -13,7 +13,7 @@ case 1:
 | Exceptions | account name is occupied by other person |
 | Related Version | US 03.01.01 |
 
- case:2
+ case 2: Sign In 
 
 | Name | Sign in |
 | --- | --- |
@@ -26,7 +26,7 @@ case 1:
 | Exceptions | user name is invalided |
 | Related Version | US 03.01.01 |
 
-case: 3
+case 3: Sign Out 
 
 | Name | Sign Out |
 | --- | --- |
@@ -39,7 +39,7 @@ case: 3
 | Exceptions | no internet connection |
 | Related Version | US 03.01.01 |
 
-case 4:
+case 4: View following participants mood events
 
 | Name | View following participants' mood events |
 | --- | --- |
@@ -52,7 +52,7 @@ case 4:
 | Exceptions | Internet connection error |
 | Related Version | US 01.02.01 |
 
-case 5:
+case 5: Detail of s Particular mood event 
 
 | Name | detail of a particular mood event |
 | --- | --- |
@@ -65,7 +65,7 @@ case 5:
 | Exceptions | Internet connection error |
 | Related Version | US 01.04.01 |
 
-case 6:
+case 6: Mood 
 
 | Name | Mood Events Map |
 | --- | --- |
