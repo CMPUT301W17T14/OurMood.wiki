@@ -100,7 +100,7 @@ case 6: Mood
 || 4. Other users must post their own moods |
 | Post-condition | User can view other followers' mood on map |
 | Basic Flow | 1. User choose the specific mood |
-|| 2. user clicks the specific mood on screen |
+||2. user clicks the specific mood on screen |
 ||3. user clicks the "convert yo map" button to see other users' moods on map. |
 | Exceptions | Internet connection error |
 | Related Version | US 06.04.01 |
@@ -119,9 +119,12 @@ case 7:
 | Primary Actor | User |
 | Goal | Allow user to see other people emotional states near by |
 | Trigger | click the "near by" button |
-| Pre-condition | 1.User should have validated account 2.User must have logged in the account 3. Other users must post their own moods |
+| Pre-condition | 1.User should have validated account |
+||2.User must have logged in the account |
+||3. Other users must post their own moods |
 | Post-condition | User can view other followers' mood within 5 km of user's current location |
-| Basic Flow | 1.  user clicks the "near by" button /2. user see other users' moods near by. |
+| Basic Flow | 1.  user clicks the "near by" button |
+||2. user see other users' moods near by. |
 | Exceptions | Internet connection error |
 | Related Version | US 06.03.01 |
 
@@ -133,9 +136,14 @@ case 8:
 | Primary Actor | User |
 | Goal | Allow user to see own location and select the correct location |
 | Trigger | choose adding location when post new mood |
-| Pre-condition | 1.User should post new mood/ 2.User must have logged in the account /3. user should choose add location |
+| Pre-condition | 1.User should post new mood |
+||2.User must have logged in the account |
+||3. user should choose add location |
 | Post-condition | User post mood with own location |
-| Basic Flow | 1.  user is on the process of posting mood /2. user click the location button to get a position data /3. user add the location data on the mood /4. user post the mood with location |
+| Basic Flow | 1.  user is on the process of posting mood |
+||2. user click the location button to get a position data |
+||3. user add the location data on the mood |
+||4. user post the mood with location |
 | Exceptions | map app cannot be used|
 | Related Version | US 06.01.01 |
 
