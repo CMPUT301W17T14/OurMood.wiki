@@ -31,20 +31,22 @@ case 1: Sign Up
 ||3. Participant enters username |
 ||4. Participant enters the Home page  |
 | Exceptions | Participant name is invalided |
-| Related Version | US 03.01.01 |
+| Related Requirement | US 03.01.01 |
 
 case 3: Sign Out 
 
 | Name | Sign Out |
 | --- | --- |
-| Primary Actor | User |
-| Goal | Allow user to log out account  |
-| Trigger | Click the button to allow user to log out account |
-| Pre-condition | User should have validated account and User must have logged in the account  |
-| Post-condition | User can sign out the app from app |
-| Basic Flow | 1. User enters username / 2. user click the sign out button /2. User enters to the Home page|
+| Primary Actor | Participant |
+| Goal | Allow participant to log out account  |
+| Trigger | Click the button to allow participant to log out account |
+| Pre-condition | Participant should have validated account and participant must have logged in the account  |
+| Post-condition | Participant can sign out the app from app |
+| Basic Flow | 1. Participant clicks the sign out button
+||2. Participant enters username 
+||3. Participant enters to the Home page|
 | Exceptions | no internet connection |
-| Related Version | US 03.01.01 |
+| Related Requirement | US 03.01.01 |
 
 case 4: View following participants mood events
 
