@@ -91,40 +91,34 @@ case 6: Mood
 
 | Name | Mood Events Map |
 | --- | --- |
-| Primary Actor | User |
-| Goal | Allow user to see other people emotional states and user name in map  |
+| Primary Actor | Participant |
+| Goal | Allow Participant to see other people emotional states and Participant name in map  |
 | Trigger | click the "convert to map" button |
-| Pre-condition | 1.User should have validated account |
-|| 2.User must have logged in the account |
-||3.User must follow other users|
-|| 4. Other users must post their own moods |
-| Post-condition | User can view other followers' mood on map |
-| Basic Flow | 1. User choose the specific mood |
-||2. user clicks the specific mood on screen |
-||3. user clicks the "convert yo map" button to see other users' moods on map. |
+| Pre-condition | 1.Participant should have validated account |
+|| 2.Participant must have logged in the account |
+|| 3.Participant must follow other Participants|
+|| 4. Other Participants must post their own moods |
+| Post-condition | Participant can view other followers' mood on map |
+| Basic Flow | 1. Participant choose the specific mood |
+|| 2. Participant clicks the specific mood on screen |
+|| 3. Participant clicks the "convert yo map" button to see other Participants' moods on map. |
 | Exceptions | Internet connection error |
 | Related Version | US 06.04.01 |
-
-
-
-
-
-
 
 
 case 7:
 
 | Name | Mood Events Nearby |
 | --- | --- |
-| Primary Actor | User |
-| Goal | Allow user to see other people emotional states near by |
+| Primary Actor | Participant |
+| Goal | Allow Participant to see other people emotional states near by |
 | Trigger | click the "near by" button |
-| Pre-condition | 1.User should have validated account |
-||2.User must have logged in the account |
-||3. Other users must post their own moods |
-| Post-condition | User can view other followers' mood within 5 km of user's current location |
-| Basic Flow | 1.  user clicks the "near by" button |
-||2. user see other users' moods near by. |
+| Pre-condition | 1.Participant should have validated account |
+|| 2.Participant must have logged in the account |
+|| 3. Other Participants must post their own moods |
+| Post-condition | Participant can view other followers' mood within 5 km of Participant's current location |
+| Basic Flow | 1.  Participant clicks the "near by" button |
+|| 2. Participant see other Participants' moods near by. |
 | Exceptions | Internet connection error |
 | Related Version | US 06.03.01 |
 
@@ -133,41 +127,37 @@ case 8:
 
 | Name | Select Your Location |
 | --- | --- |
-| Primary Actor | User |
-| Goal | Allow user to see own location and select the correct location |
+| Primary Actor | Participant |
+| Goal | Allow Participant to see own location and select the correct location |
 | Trigger | choose adding location when post new mood |
-| Pre-condition | 1.User should post new mood |
-||2.User must have logged in the account |
-||3. user should choose add location |
-| Post-condition | User post mood with own location |
-| Basic Flow | 1.  user is on the process of posting mood |
-||2. user click the location button to get a position data |
-||3. user add the location data on the mood |
-||4. user post the mood with location |
+| Pre-condition | 1.Participant should post new mood |
+|| 2.Participant must have logged in the account |
+|| 3. Participant should choose add location |
+| Post-condition | Participant post mood with own location |
+| Basic Flow | 1.  Participant is on the process of posting mood |
+|| 2. Participant click the location button to get a position data |
+|| 3. Participant add the location data on the mood |
+|| 4. Participant post the mood with location |
 | Exceptions | map app cannot be used|
 | Related Version | US 06.01.01 |
-
-
 
 
 case 9:
 
 | Name | My Mood Events Map |
 | --- | --- |
-| Primary Actor | User |
-| Goal | Allow user to see see own emotional states in map |
+| Primary Actor | Participant |
+| Goal | Allow Participant to see see own emotional states in map |
 | Trigger | click "convert to map" bottom in profile page|
-| Pre-condition | 1.User should post mood before |
-|| 2.User must have logged in the account |
-||3. user should be in profile page  |
-| Post-condition | User view own moods on map |
-| Basic Flow | 1.  user click the profile button and enter profile page |
-|| 2. user click the "convert to map" button. |
-|| 3. user view own moods on map |
+| Pre-condition | 1.Participant should post mood before |
+|| 2. Participant must have logged in the account |
+|| 3. Participant should be in profile page  |
+| Post-condition | Participant view own moods on map |
+| Basic Flow | 1.  Participant click the profile button and enter profile page |
+|| 2. Participant click the "convert to map" button. |
+|| 3. Participant view own moods on map |
 | Exceptions | map app cannot be used, internet connection error|
 | Related Version | US 06.02.01 |
-
-
 
 
 
