@@ -254,11 +254,11 @@ Use Case 14: Add Mood Event
 ||3. participant clicks Add Mood Event button |
 ||4. participant is taken to the add mood event |
 ||5. participant selects mood | 
-||5. participant selects Trigger textView and enters their text | 
-||6. participant selects social situation |
-||7. participant chooses picture for mood |
-||8. participant can add their current location | 
-||9. participant can back to homepage |
+||6. participant selects Trigger textView and enters their text | 
+||7. participant selects social situation |
+||8. participant chooses picture for mood |
+||9. participant can add their current location | 
+||10. participant can back to homepage |
 | Exceptions |	Internet connection error|
 | Related requirement | 01.05.01 |
  
