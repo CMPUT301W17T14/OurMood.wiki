@@ -9,10 +9,11 @@ case 1: Sign Up
 | Trigger | Click the button to allow participant to create account |
 | Pre-condition | Participant should have a unique name  |
 | Post-condition | Participant account created |
-| Basic Flow | 1. Participant  clicks on the textView |
-||2. Participant enters unique username |
-||3. Participant  clicks signup button |
-||4. Participant  enter in the Home page  |
+| Basic Flow | 1. Participant  clicks on the Sign Up button |
+||2. Participant clicks on the text View |
+||3. Participant enters unique username |
+||4. Participant  clicks signup button |
+||5. Participant  enter in the Home page  |
 | Exceptions | account name is occupied by other person |
 | Related Requirement | US 03.01.01 |
 
@@ -20,13 +21,16 @@ case 1: Sign Up
 
 | Name | Sign in |
 | --- | --- |
-| Primary Actor | User |
-| Goal | Allow user to log in account  |
-| Trigger | Click the button to allow user to log in account |
-| Pre-condition | User should have validated account  |
-| Post-condition | User can enter the app from Home page |
-| Basic Flow | 1. User enters username \2. User enters the Home page  |
-| Exceptions | user name is invalided |
+| Primary Actor | Participant |
+| Goal | Allow participant to log in account  |
+| Trigger | Click the button to allow participant to log in account |
+| Pre-condition | Participant should have validated account  |
+| Post-condition | Participant can enter the app from Home page |
+| Basic Flow | 1. Participant clicks on the Sign In button |
+||2. Participant clicks on the text View |
+||3. Participant enters username |
+||4. Participant enters the Home page  |
+| Exceptions | Participant name is invalided |
 | Related Version | US 03.01.01 |
 
 case 3: Sign Out 
