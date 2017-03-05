@@ -33,7 +33,7 @@ case 1: Sign Up
 ||2. Participant clicks on the text View |
 ||3. Participant enters username |
 ||4. Participant enters the Home page  |
-| Exceptions | Username has not been signed up |
+| Exceptions | Account name has not been signed up |
 | Related Requirement | US 03.01.01 |
 
 case 3: Sign Out 
