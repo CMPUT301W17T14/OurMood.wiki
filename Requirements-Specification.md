@@ -16,7 +16,8 @@ case 1: Sign Up
 || 5. If username is not occupied,  Participant enters "Sign Up Succeed" Page |
 || 6. Participant clicks "Start Surfing" button |
 || 7. Participant  enters Home page  |
-| Exceptions | account name is occupied by other person |
+| Exceptions | 1. Account name is occupied by other person |
+|| 2. Account name is invalid |
 | Related Requirement | US 03.01.01 |
 
  case 2: Sign In 
@@ -32,7 +33,7 @@ case 1: Sign Up
 ||2. Participant clicks on the text View |
 ||3. Participant enters username |
 ||4. Participant enters the Home page  |
-| Exceptions | Participant name is invalided |
+| Exceptions | Username has not been signed up |
 | Related Requirement | US 03.01.01 |
 
 case 3: Sign Out 
