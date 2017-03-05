@@ -193,12 +193,14 @@ Use Case 11: Search New Friends
 
 | Name | Search New Friends |
 | --- | --- |
-| Primary Actor | User |
-| Goal | User can send follow request to other users |
-| Trigger | Click Add New Friend button |
-| Pre-condition | User chooses the SearchNewFriends option  |
-| Post-condition | Request sent to selected user. On success, the other user will get a invitation |
-| Basic Flow | 	1. User search for a friend 2. User click add new friend button 3. If accept, user can receives followed user's mood events |
+| Primary Actor | Participant |
+| Goal | Participant can send follow request to other users |
+| Trigger | Participant click Add New Friend button |
+| Pre-condition | Participant chooses the SearchNewFriends option  |
+| Post-condition | Request sent to selected Participant, the other Participants will get a invitation. If the selected Participant accept, participant can follow the selected Participant|
+| Basic Flow |1. When press Search New Friends button, Participant can search a friend by name|
+||2. Participant click add new friend button |
+||3. If accept, Participant can receives followed user's mood events |
 | Exceptions | Internet connection error |
 | Related Use Case | 05.03.01 |
 
@@ -208,28 +210,31 @@ Use Case 12: New Follower
 
 | Name | New Follower |
 | --- | --- |
-| Primary Actor | User |
-| Goal | User can accept an request from other users  |
+| Primary Actor | Participant |
+| Goal | Participant can accept an request from other users  |
 | Trigger | Click accept button |
-| Pre-condition | receive request from other user  |
-| Post-condition | User accept the other to follow |
-| Basic Flow | 	1. Another user requests to follow 2. After accepting, can back to main page |
+| Pre-condition | receive request from other Participant  |
+| Post-condition | Participant accept the other to follow |
+| Basic Flow | 	1. Another Participant requests to follow |
+||2. After accepting, can back to main page |
 | Exceptions | Internet connection error |
-| Related Use Case | 05.04.01, 05.02.01 |
+| Related Use Case | 05.04.01 &05.02.01 |
 
 
 Use Case 13: Filter Mood History
 
 | Name | Filter Mood History |
 | --- | --- |
-| Primary Actor | User |
+| Primary Actor | Participant |
 | Goal | User can filter mood history  |
 | Trigger | Click filter button |
-| Pre-condition | User successfully login |
+| Pre-condition | Participant successfully login |
 | Post-condition | Shows filtered results |
-| Basic Flow | 1. User click filter button 2. Shows a list order by different filter methods 3. User can click one of mood event to see details |
+| Basic Flow | 1. Participant click filter button |
+||2. Shows a list order by different filter methods |
+||3. Participant can click one of mood event to see details |
 | Exceptions | Internet connection error |
-| US covering | 04.02.01, 04.03.01, 04.04.01|
+| US covering | 04.02.01 &04.03.01 &04.04.01|
 
 
 
@@ -313,4 +318,3 @@ Use Case 17: Like other users' mood
 ||4. participant clicks the "like" button in the mood |
 | Exceptions |	Internet connection error|
 |Related requirement | "wow" |
-
