@@ -10,10 +10,12 @@ case 1: Sign Up
 | Pre-condition | Participant should have a unique name  |
 | Post-condition | Participant account created |
 | Basic Flow | 1. Participant  clicks on the Sign Up button |
-||2. Participant clicks on the text View |
-||3. Participant enters unique username |
-||4. Participant  clicks signup button |
-||5. Participant  enter in the Home page  |
+|| 2. Participant clicks on the text View |
+|| 3. Participant enters unique username |
+|| 4. Participant  clicks signup button |
+|| 5. If username is not occupied,  Participant enters "Sign Up Succeed" Page |
+|| 6. Participant clicks "Start Surfing" button |
+|| 7. Participant  enters Home page  |
 | Exceptions | account name is occupied by other person |
 | Related Requirement | US 03.01.01 |
 
