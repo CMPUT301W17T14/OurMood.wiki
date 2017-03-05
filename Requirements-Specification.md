@@ -52,27 +52,37 @@ case 4: View following participants mood events
 
 | Name | View following participants' mood events |
 | --- | --- |
-| Primary Actor | User |
-| Goal | Allow user to view been followed users' mood events  |
+| Primary Actor | Participant |
+| Goal | Allow participant to view been followed users' mood events  |
 | Trigger | touch the screen to display the moods |
-| Pre-condition | 1.User should have validated account 2.User must have logged in the account 3.User must follow other users |
+| Pre-condition | 1.Participant should have validated account |
+||2.Participant must have logged in the account |
+||3.Participant must follow other participant |
 | Post-condition | User can view all other followers' mood |
-| Basic Flow | 1. User touch the screen / 2. user view the other users' moods |
+| Basic Flow | 1. Participant click on the friends button |
+|| 2. Participant view a list of his friends |
+|| 3. Participant click on the name of one of his/her friend |
+|| 4. Participant view a list of his/her friend's moods |
 | Exceptions | Internet connection error |
-| Related Version | US 01.02.01 |
+| Related Requirement | US 01.02.01 |
 
 case 5: Detail of s Particular mood event 
 
 | Name | detail of a particular mood event |
 | --- | --- |
-| Primary Actor | User |
-| Goal | Allow user to View detail of a particular mood event  |
+| Primary Actor | Participant |
+| Goal | Allow participant to view detail of a particular mood event  |
 | Trigger | touch the specific mood on screen |
-| Pre-condition | 1.User should have validated account 2.User must have logged in the account 3.User must follow other users 4. Other users must post their own moods |
-| Post-condition | User can view the detail of other followers' mood |
-| Basic Flow | 1. User choose the specific mood / 2. user clicks the specific mood on screen |
+| Pre-condition | 1.Participant should have validated account |
+|| 2.Participant must have logged in the account |
+|| 3.Participant must follow other Requirement |
+|| 4. Other Participant must post their own moods |
+| Post-condition | Participant can view the detail of other followers' mood |
+| Basic Flow | 1. Participant choose the specific mood |
+|| 2. Participant clicks the specific mood on screen |
+|| 3. Participant can view the detail of this mood event |
 | Exceptions | Internet connection error |
-| Related Version | US 01.04.01 |
+| Related Requirement | US 01.04.01 |
 
 case 6: Mood 
 
