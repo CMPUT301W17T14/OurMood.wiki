@@ -157,9 +157,13 @@ case 9:
 | Primary Actor | User |
 | Goal | Allow user to see see own emotional states in map |
 | Trigger | click "convert to map" bottom in profile page|
-| Pre-condition | 1.User should post mood before / 2.User must have logged in the account /3. user should be in profile page  |
+| Pre-condition | 1.User should post mood before |
+|| 2.User must have logged in the account |
+||3. user should be in profile page  |
 | Post-condition | User view own moods on map |
-| Basic Flow | 1.  user click the profile button and enter profile page /2. user click the "convert to map" button. /3. user view own moods on map |
+| Basic Flow | 1.  user click the profile button and enter profile page |
+|| 2. user click the "convert to map" button. |
+|| 3. user view own moods on map |
 | Exceptions | map app cannot be used, internet connection error|
 | Related Version | US 06.02.01 |
 
