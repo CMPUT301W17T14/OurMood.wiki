@@ -156,14 +156,15 @@ Use Case 10: Add Mood Event
 |Post-condition| New mood event shows up on the top of the moods' list|
 | Basic Flow | 1. Participant presses "Add Mood" button on Profile interface |
 ||2. Participant is taken to the add mood event|
-||3. Participant selects mood drop-down and picks preselected moods |
+||3. Participant selects a emotional state|
 ||4. Participant selects Trigger textView and enters their text|
-||5. Participant selects social situation drop-down and selects preselected situations |
+||5. Participant selects social situation and enters some text|
 ||6. Participant chooses to enter picture for their mood|
 ||7. Participant chooses to add their current location |
-||8. Participant presses checkmark at top of page |
+||8. Participant presses send button to post a mood event |
 ||9. App takes user back to homepage|
-| Exceptions |	Internet connection error|
+| Exceptions |1.Internet connection error|
+||2.Press button without select a emotional state|
 |Related Use Cases | US 01.01.01 &02.01.01 &02.02.01 &02.04.01|
 
 
@@ -265,7 +266,6 @@ Use Case 17: Like other users' mood
 | Basic Flow | 1. User click specific mood it like  2. User click the "like" button |
 | Exceptions |	Internet connection error|
 |Related Use Cases | "wow" |
-
 
 
 
