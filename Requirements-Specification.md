@@ -277,7 +277,7 @@ Use Case 15: Edit Mood Event
 ||3. participant clicka one of mood event in the list |
 ||4. participant can edit mood event for mood, Trigger, social situation, picture, location |
 ||5. participant can click save button |
-||5. participant goes back to main  page |
+||6. participant goes back to main  page |
 | Exceptions |	Internet connection error|
 |Related requirement | 01.06.01 |
 
@@ -316,7 +316,7 @@ Use Case 17: Like other users' mood
 | Basic Flow | 1.participant log in account |
 ||2. participant goes to main page |
 ||3. participant clicks specific mood he or she like |  
-||2. participant clicks the "like" button in the mood |
+||4. participant clicks the "like" button in the mood |
 | Exceptions |	Internet connection error|
 |Related requirement | "wow" |
 
