@@ -149,14 +149,22 @@ Use Case 10: Add Mood Event
 
 |Name | Add Mood Event |
 | --- | --- |
-|Primary Actor | User |
-|Goal |Allow user to start creating a new mood|
+|Primary Actor | Participant |
+|Goal |Allow user to start creating a new mood on Profile interface|
 |Trigger | Click on the Add Mood button|
 |Pre-condition | User successfully login |
 |Post-condition| New mood event shows up on the top of the moods' list|
-| Basic Flow | 1. User presses "Add Mood" button 2. User is taken to the add mood event 3. User selects mood drop-down and picks preselected moods 4. User selects Trigger textView and enters their text 5. User selects social situation drop-down and selects preselected situations 6. User chooses to enter picture for their mood 7. User chooses to add their current location 8. User presses checkmark at top of page 9. App takes user back to homepage|
+| Basic Flow | 1. Participant presses "Add Mood" button on Profile interface |
+||2. Participant is taken to the add mood event|
+||3. Participant selects mood drop-down and picks preselected moods |
+||4. Participant selects Trigger textView and enters their text|
+||5. Participant selects social situation drop-down and selects preselected situations |
+||6. Participant chooses to enter picture for their mood|
+||7. Participant chooses to add their current location |
+||8. Participant presses checkmark at top of page |
+||9. App takes user back to homepage|
 | Exceptions |	Internet connection error|
-|Related Use Cases | US 01.01.01 &02.01.01&02.02.01&02.04.01|
+|Related Use Cases | US 01.01.01 &02.01.01 &02.02.01 &02.04.01|
 
 
 
