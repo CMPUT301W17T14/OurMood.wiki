@@ -4,14 +4,17 @@ case 1: Sign Up
 
 | Name | Sign up |
 | --- | --- |
-| Primary Actor | User |
-| Goal | Allow user to create account  |
-| Trigger | Click the button to allow user to create account |
-| Pre-condition | User should have a unique name  |
-| Post-condition | User account created |
-| Basic Flow | 1. User enters unique username  \2. User clicks signup button\3. User enter in the Home page  |
+| Primary Actor | Participant |
+| Goal | Allow participant  to create account  |
+| Trigger | Click the button to allow participant to create account |
+| Pre-condition | Participant should have a unique name  |
+| Post-condition | Participant account created |
+| Basic Flow | 1. Participant  clicks on the textView |
+||2. Participant enters unique username |
+||3. Participant  clicks signup button |
+||4. Participant  enter in the Home page  |
 | Exceptions | account name is occupied by other person |
-| Related Version | US 03.01.01 |
+| Related Requirement | US 03.01.01 |
 
  case 2: Sign In 
 
