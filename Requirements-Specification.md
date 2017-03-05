@@ -98,7 +98,9 @@ case 6: Mood
 ||3.User must follow other users|
 || 4. Other users must post their own moods |
 | Post-condition | User can view other followers' mood on map |
-| Basic Flow | 1. User choose the specific mood / 2. user clicks the specific mood on screen 3. user clicks the "convert yo map" button to see other users' moods on map. |
+| Basic Flow | 1. User choose the specific mood |
+|| 2. user clicks the specific mood on screen |
+||3. user clicks the "convert yo map" button to see other users' moods on map. |
 | Exceptions | Internet connection error |
 | Related Version | US 06.04.01 |
 
