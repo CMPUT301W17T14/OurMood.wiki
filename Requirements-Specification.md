@@ -238,45 +238,67 @@ Use Case 13: Filter Mood History
 | US covering | 04.02.01, 04.03.01, 04.04.01|
 
 
+
 Use Case 14: Add Mood Event
  
 |Name | Add Mood Event |
 | --- | --- |
-|Primary Actor | User |
-|Goal | user can add a new mood|
+|Primary Actor | Participant |
+|Goal | participant can add a new mood|
 |Trigger | Click on the Add Mood Event button|
-|Pre-condition | User login |
+|Pre-condition | 1.particiant should have a active account |
+||2. paticipant should log in his or her account |
 |Post-condition| New mood event add to the mood event list|
-| Basic Flow | 1. User click Add Mood Event button 2. User is taken to the add mood event 3. User selects mood 4. User selects Trigger textView and enters their text 5. User selects social situation 6. User chooses picture for mood 7. User can add their current location 8. user can back to homepage|
+| Basic Flow | 1.participant log in account |
+||2. participant goes to main page |
+||3. participant clicks Add Mood Event button |
+||4. participant is taken to the add mood event |
+||5. participant selects mood | 
+||5. participant selects Trigger textView and enters their text | 
+||6. participant selects social situation |
+||7. participant chooses picture for mood |
+||8. participant can add their current location | 
+||9. participant can back to homepage |
 | Exceptions |	Internet connection error|
-|Related Use Cases | 01.05.01 |
+| Related requirement | 01.05.01 |
  
 Use Case 15: Edit Mood Event
  
 |Name | Edit Mood Event |
 | --- | --- |
-|Primary Actor | User |
-|Goal | user can edit a mood event |
-|Trigger | Click on one of mood event in the list|
-|Pre-condition | User login |
+|Primary Actor | participant |
+|Goal | participant can edit a mood event |
+|Trigger | participant Clicks on one of mood event in the list to edit mood|
+|Pre-condition |  1.particiant should have a active account |
+||2. paticipant should log in his or her account |
 |Post-condition| Save edited mood event|
-| Basic Flow | 1. User click one of mood event in the list 2. User can edit mood event for mood, Trigger, social situation, picture, location 3. user can click save button and then back |
+| Basic Flow | 1.participant log in account |
+||2. participant goes to main page |
+||3. participant clicka one of mood event in the list |
+||4. participant can edit mood event for mood, Trigger, social situation, picture, location |
+||5. participant can click save button |
+||5. participant goes back to main  page |
 | Exceptions |	Internet connection error|
-|Related Use Cases | 01.06.01 |
+|Related requirement | 01.06.01 |
 
 
 Use Case 16: View Mood Event
  
 |Name | View Mood Event |
 | --- | --- |
-|Primary Actor | User |
-|Goal | user can view a mood event |
+|Primary Actor | participant |
+|Goal | participant can view a mood event |
 |Trigger | click profile button|
-|Pre-condition | User login |
+|Pre-condition | 1.particiant should have a active account |
+||2. paticipant should log in his or her account |
 |Post-condition| show mood event list|
-| Basic Flow | 1. User click profile 2. User can click one mood event to see details and back |
+| Basic Flow | 1.participant log in account |
+||2. participant goes to main page |
+||3. participant clicks profile |
+||4. participant can click one mood event to see details and back |
+||5. participant clicks back to go back to home page |
 | Exceptions |	Internet connection error|
-|Related Use Cases | 04.01.01 |
+|Related requirement | 04.01.01 |
 
 
 
@@ -284,39 +306,17 @@ Use Case 17: Like other users' mood
  
 |Name | Like other users' mood |
 | --- | --- |
-|Primary Actor | User |
-|Goal | user tries to show own love and like to other users' moods |
-|Trigger | click "like" button|
-|Pre-condition | 1.User must have logged in the account /2. user must can view other users moods /3.user should like other users' moods|
+|Primary Actor | participant |
+|Goal | participant tries to show own love and like to other users' moods |
+|Trigger | click "like" button to show the love |
+|Pre-condition | 1.participant must have logged in the account |
+||2. participant must can view other users moods |
+||3. participant should like other users' moods|
 |Post-condition| user post like on other users' moods|
-| Basic Flow | 1. User click specific mood it like  2. User click the "like" button |
+| Basic Flow | .participant log in account |
+||2. participant goes to main page |
+||3. participant clicks specific mood he or she like |  
+||2. participant clicks the "like" button in the mood |
 | Exceptions |	Internet connection error|
-|Related Use Cases | "wow" |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+|Related requirement | "wow" |
 
