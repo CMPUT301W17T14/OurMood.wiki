@@ -313,7 +313,7 @@ Use Case 17: Like other users' mood
 ||2. participant must can view other users moods |
 ||3. participant should like other users' moods|
 |Post-condition| user post like on other users' moods|
-| Basic Flow | .participant log in account |
+| Basic Flow | 1.participant log in account |
 ||2. participant goes to main page |
 ||3. participant clicks specific mood he or she like |  
 ||2. participant clicks the "like" button in the mood |
