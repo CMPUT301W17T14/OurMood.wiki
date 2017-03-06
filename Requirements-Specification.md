@@ -87,7 +87,7 @@ case 5: Detail of s Particular mood event
 | Exceptions | Internet connection error |
 | Related Requirement | US 01.04.01 |
 
-case 6: Mood 
+case 6: Mood Event Map
 
 | Name | Mood Events Map |
 | --- | --- |
@@ -106,7 +106,7 @@ case 6: Mood
 | Related Version | US 06.04.01 |
 
 
-case 7:
+case 7: Mood Events Nearby 
 
 | Name | Mood Events Nearby |
 | --- | --- |
@@ -123,7 +123,7 @@ case 7:
 | Related Version | US 06.03.01 |
 
 
-case 8:
+case 8: Select Your Location
 
 | Name | Select Your Location |
 | --- | --- |
@@ -142,7 +142,7 @@ case 8:
 | Related Version | US 06.01.01 |
 
 
-case 9:
+case 9: My mood Events Map 
 
 | Name | My Mood Events Map |
 | --- | --- |
@@ -158,7 +158,6 @@ case 9:
 || 3. Participant view own moods on map |
 | Exceptions | map app cannot be used, internet connection error|
 | Related Version | US 06.02.01 |
-
 
 
 
