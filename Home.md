@@ -1,6 +1,5 @@
 Welcome to the OurMood wiki!
 ***
-Here is part2!
 
 
 
