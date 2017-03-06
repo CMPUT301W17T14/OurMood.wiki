@@ -213,10 +213,11 @@ Use Case 12: New Follower
 | Primary Actor | Participant |
 | Goal | Participant can accept an request from other users  |
 | Trigger | Click accept button |
-| Pre-condition | receive request from other Participant  |
-| Post-condition | Participant accept the other to follow |
+| Pre-condition | Receive a request from other Participant |
+| Post-condition | Participant accept the other to follow, then the follower can view the Participant mood event|
 | Basic Flow | 	1. Another Participant requests to follow |
-||2. After accepting, can back to main page |
+||2. Participant can click the accept button to let other participant to follow|
+||3. After accepting, follower can view Participant's mood event, Participant back to main page |
 | Exceptions | Internet connection error |
 | Related Use Case | 05.04.01 &05.02.01 |
 
@@ -233,6 +234,7 @@ Use Case 13: Filter Mood History
 | Basic Flow | 1. Participant click filter button |
 ||2. Shows a list order by different filter methods |
 ||3. Participant can click one of mood event to see details |
+||4. After finish viewing, Participant can back to main interface|
 | Exceptions | Internet connection error |
 | US covering | 04.02.01 &04.03.01 &04.04.01|
 
