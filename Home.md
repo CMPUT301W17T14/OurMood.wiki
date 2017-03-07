@@ -10,4 +10,4 @@ Welcome to the OurMood wiki!
 4. [Glossary and Information Sources](https://github.com/CMPUT301W17T14/OurMood/wiki/Glossary-and-Information-Sources)
 5. [UML](https://github.com/CMPUT301W17T14/OurMood/wiki/UML)
 
-<img src="https://github.com/CMPUT301W17T14/OurMood/blob/master/doc/WechatIMG1.jpeg" width="350px" height="350px" />
+<img src="https://github.com/CMPUT301W17T14/OurMood/blob/master/doc/WechatIMG1.jpeg" width="450px" height="450px" />
