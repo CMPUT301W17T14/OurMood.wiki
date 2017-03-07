@@ -11,4 +11,4 @@ Welcome to the OurMood wiki!
 5. [UML](https://github.com/CMPUT301W17T14/OurMood/wiki/UML)
 
 ![logo](https://github.com/CMPUT301W17T14/OurMood/blob/master/doc/WechatIMG1.jpeg)
-<img src="https://github.com/CMPUT301W17T14/OurMood/blob/master/doc/WechatIMG1.jpeg/>
+<img src="https://github.com/CMPUT301W17T14/OurMood/blob/master/doc/WechatIMG1.jpeg style="zoom:50%" />
