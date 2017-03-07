@@ -9,5 +9,7 @@ Welcome to the OurMood wiki!
 3. [Release Planning](https://github.com/CMPUT301W17T14/OurMood/wiki/Release-Planning)
 4. [Glossary and Information Sources](https://github.com/CMPUT301W17T14/OurMood/wiki/Glossary-and-Information-Sources)
 5. [UML](https://github.com/CMPUT301W17T14/OurMood/wiki/UML)
+<br/>
+<br/>
 
 <img src="https://github.com/CMPUT301W17T14/OurMood/blob/master/doc/WechatIMG1.jpeg" width="450px" height="450px" />
