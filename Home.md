@@ -3,7 +3,7 @@ Welcome to the OurMood wiki!
 
 
 
-![logo](https://github.com/CMPUT301W17T14/OurMood/blob/master/doc/WechatIMG1.jpeg)
+![logo](https://github.com/CMPUT301W17T14/OurMood/blob/master/doc/WechatIMG2.jpeg)
 
 1. [Requirements Specification](https://github.com/CMPUT301W17T14/OurMood/wiki/Requirements-Specification)
 2. [User Interface Mockup and Storyboard](https://github.com/CMPUT301W17T14/OurMood/wiki/User-Interface-Mockup-and-Storyboard)
