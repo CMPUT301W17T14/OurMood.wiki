@@ -1,1 +1,1 @@
-![UML](https://github.com/CMPUT301W17T14/OurMood/blob/master/doc/UML/123UML.png)
+![UML](https://raw.githubusercontent.com/CMPUT301W17T14/OurMood/master/doc/UML/1.png)
