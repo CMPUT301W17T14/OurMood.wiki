@@ -157,7 +157,8 @@ case 9: My mood Events Map
 || 2. Participant must have logged in the account |
 || 3. Participant should be in profile page  |
 | Post-condition | Participant view own moods on map |
-| Basic Flow | 1.  Participant click the profile button and enter profile page |
+| Basic Flow | 1.  Participant click on profile button |
+||2. Participant click on my mood event history button | 
 || 2. Participant click the "convert to map" button. |
 || 3. Participant view own moods on map |
 | Exceptions | map app cannot be used, internet connection error|
