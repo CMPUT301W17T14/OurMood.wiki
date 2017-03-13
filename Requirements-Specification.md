@@ -67,7 +67,7 @@ case 4: View following participants mood events
 || 3. Participant click on the name of one of his/her friend |
 || 4. Participant view a list of his/her friend's moods |
 | Exceptions | Internet connection error |
-| Related Requirement | US 01.02.01 |
+| Related Requirement | US 05.03.01 |
 
 case 5: Detail of s Particular mood event 
 
