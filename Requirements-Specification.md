@@ -101,9 +101,9 @@ case 6: Mood Event Map
 || 4. Other Participants must post their own moods |
 | Post-condition | Participant can view other followers' mood on map |
 | Basic Flow | 1. Participant view a list of moods |
-||2. Participant click on earth icon on top right corner|
+||2. Participant click on earth icon on top right corner, aka convert to map|
 ||3. Participant switches to screen of map which can view mood events within 5 km radius|
-||4. 
+||4. Participant click the convert to map icon again to go back to main page|
 |||
 | Exceptions | Internet connection error |
 | Related Version | US 06.04.01 |
@@ -120,8 +120,9 @@ case 7: Mood Events Nearby
 || 2.Participant must have logged in the account |
 || 3. Other Participants must post their own moods |
 | Post-condition | Participant can view other followers' mood within 5 km of Participant's current location |
-| Basic Flow | 1.  Participant clicks the "near by" button |
-|| 2. Participant see other Participants' moods near by. |
+| Basic Flow |1.  Participant clicks the "near by" button at the bottom of the screen|
+||3. Participant is brought to another map screen 
+||2. Participant see other Participants' moods near by. |
 | Exceptions | Internet connection error |
 | Related Version | US 06.03.01 |
 
@@ -162,9 +163,6 @@ case 9: My mood Events Map
 | Exceptions | map app cannot be used, internet connection error|
 | Related Version | US 06.02.01 |
 
-
-
-
 Use Case 10: Add Mood Event
 
 |Name | Add Mood Event |
@@ -184,8 +182,9 @@ Use Case 10: Add Mood Event
 ||8. Participant presses send button to post a mood event |
 ||9. App takes user back to homepage|
 | Exceptions |1.Internet connection error|
-||2.Press button without select a emotional state|
-|Related Use Cases | US 01.01.01 &02.01.01 &02.02.01 &02.04.01 &01.02.01 &01.03.01|
+||2. Mood cannot be added|
+||3.Press button without select a emotional state|
+|Related Use Cases | US 01.01.01 &02.01.01 &02.02.01 &02.04.01 &01.02.01 &01.03.01 &02.03.01|
 
 
 Use Case 11: Search New Friends
@@ -214,11 +213,13 @@ Use Case 12: New Follower
 | Trigger | Click accept button |
 | Pre-condition | Receive a request from other Participant |
 | Post-condition | Participant accept the other to follow, then the follower can view the Participant mood event|
-| Basic Flow | 	1. Another Participant requests to follow |
-||2. Participant can click the accept button to let other participant to follow|
-||3. After accepting, follower can view Participant's mood event, Participant back to main page |
+| Basic Flow |1. participant Click on profile button |
+||2. participant click on follower request button |
+||3. Participant can see a list of request, with the accept button beside 
+||3. Participant can click the accept button to let other participant to follow|
+||4. After accepting, follower can view Participant's mood event, Participant back to main page |
 | Exceptions | Internet connection error |
-| Related Use Case | 05.04.01 &05.02.01 |
+| Related Use Case | US 05.02.01 |
 
 
 Use Case 13: Filter Mood History
@@ -230,10 +231,11 @@ Use Case 13: Filter Mood History
 | Trigger | Click filter button |
 | Pre-condition | Participant successfully login |
 | Post-condition | Shows filtered results |
-| Basic Flow | 1. Participant click filter button |
+| Basic Flow | 1. Participant click filter button on top left corner|
 ||2. Shows a list order by different filter methods |
-||3. Participant can click one of mood event to see details |
-||4. After finish viewing, Participant can back to main interface|
+||3. Participant can click on several filter options, including filtered emojis, keywords, and moods for last week.| 
+||4. Participant click on Update filter button to update the filter options| 
+||5. After finish viewing, Participant can back to main interface|
 | Exceptions | Internet connection error |
 | US covering | 04.02.01 &04.03.01 &04.04.01|
 
@@ -274,30 +276,7 @@ User case 15: Filter mood following list
 | US covering | US05.04.01, 05.05.01, 05.06.01|
 
 
-Use Case 16: Add Mood Event
- 
-|Name | Add Mood Event |
-| --- | --- |
-|Primary Actor | Participant |
-|Goal | participant can add a new mood|
-|Trigger | Click on the Add Mood Event button|
-|Pre-condition | 1.particiant should have a active account |
-||2. paticipant should log in his or her account |
-|Post-condition| New mood event add to the mood event list|
-| Basic Flow | 1.participant log in account |
-||2. participant goes to main page |
-||3. participant clicks Add Mood Event button |
-||4. participant is taken to the add mood event |
-||5. participant selects mood | 
-||6. participant selects Trigger textView and enters their text | 
-||7. participant selects social situation |
-||8. participant chooses picture for mood |
-||9. participant can add their current location | 
-||10. participant can back to homepage |
-| Exceptions |	Internet connection error|
-| Related requirement | 01.05.01 |
- 
-Use Case 17: Edit Mood Event
+Use Case 16: Edit Mood Event
  
 |Name | Edit Mood Event |
 | --- | --- |
@@ -312,12 +291,13 @@ Use Case 17: Edit Mood Event
 ||3. participant clicka one of mood event in the list |
 ||4. participant can edit mood event for mood, Trigger, social situation, picture, location |
 ||5. participant can click save button |
-||6. participant goes back to main  page |
-| Exceptions |	Internet connection error|
-|Related requirement | 01.06.01 |
+||6. Participant can view filtered 
+||7. participant goes back to main  page |
+| Exceptions |	Internet connection error, Mood cannot be edited|
+|Related requirement | US 01.05.01 |
 
 
-Use Case 18: View Mood Event
+Use Case 17: View Mood Event
  
 |Name | View Mood Event |
 | --- | --- |
@@ -337,7 +317,7 @@ Use Case 18: View Mood Event
 
 
 
-Use Case 19: Like other users' mood
+Use Case 18: Like other users' mood
  
 |Name | Like other users' mood |
 | --- | --- |
@@ -355,16 +335,15 @@ Use Case 19: Like other users' mood
 | Exceptions |	Internet connection error|
 |Related requirement | "wow" |
 
-Use Case 20: Offline Activities 
+Use Case 19: Offline Activities 
 
 |Name|Offline Activities|
 | --- | --- |
 |Primary Actor | participant |
-|Goal | participant able to add, edit or delete activities while offline, and sync once online|
+|Goal | participant able perform activities offline and sync once online|
 |Trigger | participant device not connected to internet|
 |Pre-condition | 1.participant must have logged in the account |
-||2. participant can enter text and status while offline|
-||3. participant should be notified that they are offline|
+||2.participant not connected online.| 
 |Post-condition| user's update offline will be synced online once connection established|
 | Basic Flow | 1. participant log in account |
 ||2. participant goes to main page |
@@ -372,5 +351,23 @@ Use Case 20: Offline Activities
 ||4. participant can edit mood events |
 ||5. participant can delete mood events | 
 ||6. mood events update will show up on screen while offline |
-| Exceptions | Internet connection error when syncing|
+| Exceptions | Internet connection error when syncing, info cannot be updated|
 |Related requirement | US 07.01.01 |
+
+Use case 20: Delete mood event 
+
+|Name|Delete mood event|
+|---|----|
+|Primary actor|Participant|
+|Goal| Participant able to delete activity|
+|Pre-condition|1. participant must be logged in the account|
+||2. participant already has mood events| 
+|Post-condition| participant's mood event successfully deleted| 
+|Basic flow|1. Participant logged into account. |
+||2. Participant click on my mood event history| 
+||3. Participant view a list of mood|
+||4. Participant click on a specific mood to see its details, with the edit button and delete button next to it|
+||5. Participant click on delete button in details | 
+||6. Participant successfully deleted mood event.| 
+|Exceptions| Participant doesn't have any mood events to delete| 
+|Related requirement | US 01.06.01|
