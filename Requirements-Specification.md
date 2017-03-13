@@ -83,7 +83,8 @@ case 5: Detail of s Particular mood event
 | Post-condition | Participant can view the detail of other followers' mood |
 | Basic Flow | 1. Participant choose the specific mood |
 || 2. Participant clicks the specific mood on screen |
-|| 3. Participant can view the detail of this mood event |
+|| 3. Participant can view the detail of this mood event on a new screen|
+|| 4. Participant can use back button and go to menu, which allows them to click on another mood event| 
 | Exceptions | Internet connection error |
 | Related Requirement | US 01.04.01 |
 
@@ -99,9 +100,11 @@ case 6: Mood Event Map
 || 3.Participant must follow other Participants|
 || 4. Other Participants must post their own moods |
 | Post-condition | Participant can view other followers' mood on map |
-| Basic Flow | 1. Participant choose the specific mood |
-|| 2. Participant clicks the specific mood on screen |
-|| 3. Participant clicks the "convert yo map" button to see other Participants' moods on map. |
+| Basic Flow | 1. Participant view a list of moods |
+||2. Participant click on earth icon on top right corner|
+||3. Participant switches to screen of map which can view mood events within 5 km radius|
+||4. 
+|||
 | Exceptions | Internet connection error |
 | Related Version | US 06.04.01 |
 
