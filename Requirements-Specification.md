@@ -162,8 +162,6 @@ case 9: My mood Events Map
 
 
 
-
-
 Use Case 10: Add Mood Event
 
 |Name | Add Mood Event |
@@ -172,20 +170,19 @@ Use Case 10: Add Mood Event
 |Goal |Allow user to start creating a new mood on Profile interface|
 |Trigger | Click on the Add Mood button|
 |Pre-condition | User successfully login |
-|Post-condition| New mood event shows up on the top of the moods' list|
+|Post-condition| New mood event shows up on the top of the moods' list, displaying emoji, text and location|
 | Basic Flow | 1. Participant presses "Add Mood" button on Profile interface |
 ||2. Participant is taken to the add mood event|
-||3. Participant selects a emotional state|
+||3. Participant selects a emotional state, which can be anger, confusion, disgust, fear, happiness, sadness, shame, surprise|
 ||4. Participant selects Trigger textView and enters their text|
 ||5. Participant selects social situation and enters some text|
-||6. Participant chooses to enter picture for their mood|
+||6. Participant chooses to enter emoji for their mood, which have different symbols and colours.|
 ||7. Participant chooses to add their current location |
 ||8. Participant presses send button to post a mood event |
 ||9. App takes user back to homepage|
 | Exceptions |1.Internet connection error|
 ||2.Press button without select a emotional state|
-|Related Use Cases | US 01.01.01 &02.01.01 &02.02.01 &02.04.01|
-
+|Related Use Cases | US 01.01.01 &02.01.01 &02.02.01 &02.04.01 &01.02.01 &01.03.01|
 
 
 Use Case 11: Search New Friends
@@ -238,8 +235,43 @@ Use Case 13: Filter Mood History
 | US covering | 04.02.01 &04.03.01 &04.04.01|
 
 
+Use Case 14: Follow other mood events 
 
-Use Case 14: Add Mood Event
+| Name | Follow other mood events|
+| --- | --- |
+| Primary Actor | Participant |
+| Goal | User can follow other people's most recent mood event |
+| Trigger | Click mood event history button |
+| Pre-condition | Participant successfully login |
+| Post-condition | Shows list of results |
+| Basic Flow | 1. Participant click on start surfing button|
+||2. Shows a list order by different filter methods |
+||3. Participant can click one of mood event to see details |
+||4. Participant can ask other participants to follow their most recent mood event | 
+||5. After following, the details of that specific mood event will be displayed | 
+||6. After finish following, Participant can back to main interface |
+| Exceptions | Internet connection error |
+| US covering | US 05.01.01|
+
+User case 15: Filter mood following list
+
+| Name | Filter mood following list |
+| --- | --- |
+| Primary Actor | Participant |
+| Goal | User can filter mood history of people followed |
+| Trigger | Click update filter button after making selection in the filter menu|
+| Pre-condition | Participant successfully login |
+| Post-condition | Shows filtered moods according to selection|
+| Basic Flow | 1. Participant click on several filter options |
+||2. Checkmark the boxes once option is clicked on  |
+||3. Keyword can be entered, but optional |
+||4. After update filter button is clicked, the result is displayed according to the filter|
+||5. After finish following the participant can go back to the main interface, or click other buttons. 
+| Exceptions | Internet connection error |
+| US covering | US05.04.01, 05.05.01, 05.06.01|
+
+
+Use Case 16: Add Mood Event
  
 |Name | Add Mood Event |
 | --- | --- |
@@ -262,7 +294,7 @@ Use Case 14: Add Mood Event
 | Exceptions |	Internet connection error|
 | Related requirement | 01.05.01 |
  
-Use Case 15: Edit Mood Event
+Use Case 17: Edit Mood Event
  
 |Name | Edit Mood Event |
 | --- | --- |
@@ -282,7 +314,7 @@ Use Case 15: Edit Mood Event
 |Related requirement | 01.06.01 |
 
 
-Use Case 16: View Mood Event
+Use Case 18: View Mood Event
  
 |Name | View Mood Event |
 | --- | --- |
@@ -302,7 +334,7 @@ Use Case 16: View Mood Event
 
 
 
-Use Case 17: Like other users' mood
+Use Case 19: Like other users' mood
  
 |Name | Like other users' mood |
 | --- | --- |
@@ -320,7 +352,7 @@ Use Case 17: Like other users' mood
 | Exceptions |	Internet connection error|
 |Related requirement | "wow" |
 
-Use Case 18: Offline Activities 
+Use Case 20: Offline Activities 
 
 |Name|Offline Activities|
 | --- | --- |
