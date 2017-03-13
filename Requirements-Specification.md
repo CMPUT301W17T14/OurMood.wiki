@@ -319,3 +319,23 @@ Use Case 17: Like other users' mood
 ||4. participant clicks the "like" button in the mood |
 | Exceptions |	Internet connection error|
 |Related requirement | "wow" |
+
+Use Case 18: Offline Activities 
+
+|Name|Offline Activities|
+| --- | --- |
+|Primary Actor | participant |
+|Goal | participant able to add, edit or delete activities while offline, and sync once online|
+|Trigger | participant device not connected to internet|
+|Pre-condition | 1.participant must have logged in the account |
+||2. participant can enter text and status while offline|
+||3. participant should be notified that they are offline|
+|Post-condition| user's update offline will be synced online once connection established|
+| Basic Flow | 1. participant log in account |
+||2. participant goes to main page |
+||3. participant can add mood events |  
+||4. participant can edit mood events |
+||5. participant can delete mood events | 
+||6. mood events update will show up on screen while offline |
+| Exceptions | Internet connection error when syncing|
+|Related requirement | US 07.01.01 |
