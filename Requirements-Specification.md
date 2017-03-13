@@ -235,6 +235,7 @@ Use Case 13: Filter Mood History
 ||2. Shows a list order by different filter methods |
 ||3. Participant can click on several filter options, including filtered emojis, keywords, and moods for last week.| 
 ||4. Participant click on Update filter button to update the filter options| 
+||5. After filtering, the filtered moods will be displayed| 
 ||5. After finish viewing, Participant can back to main interface|
 | Exceptions | Internet connection error |
 | US covering | 04.02.01 &04.03.01 &04.04.01|
