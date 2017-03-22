@@ -269,11 +269,11 @@ User case 15: Filter mood following list
 | Trigger | Click update filter button after making selection in the filter menu|
 | Pre-condition | Participant successfully login |
 | Post-condition | Shows filtered moods according to selection|
-| Basic Flow | 1. Participant click on several filter options |
-| |2. Checkmark the boxes once option is clicked on  |
+| Basic Flow | 1. Participant click on several filter options, including view last week, view event with mood, view event with keyword, and view by number of likes with the most likes coming in on the top. |
+| |2. Check-mark the boxes once option is clicked on|
 | |3. Keyword can be entered, but optional |
-| |4. After update filter button is clicked, the result is displayed according to the filter|
-| |5. After finish following the participant can go back to the main interface, or click other buttons. 
+| |4. After update filter button is clicked, the result is displayed according to the filter.|
+| |5. After finish following the participant can go back to the main interface, or click other buttons.|
 | Exceptions | Internet connection error |
 | US covering | US05.04.01, 05.05.01, 05.06.01|
 
@@ -285,12 +285,12 @@ Use Case 16: Edit Mood Event
 |Primary Actor | participant |
 |Goal | participant can edit a mood event |
 |Trigger | participant Clicks on one of mood event in the list to edit mood|
-|Pre-condition |  1.particiant should have a active account |
-| |2. paticipant should log in his or her account |
+|Pre-condition |  1.participant should have a active account |
+| |2. participant should log in his or her account |
 |Post-condition| Save edited mood event|
 | Basic Flow | 1.participant log in account |
 | |2. participant goes to main page |
-| |3. participant clicka one of mood event in the list |
+| |3. participant clicks one of mood event in the list |
 | |4. participant can edit mood event for mood, Trigger, social situation, picture, location |
 | |5. participant can click save button |
 | |6. Participant can view filtered 
@@ -306,8 +306,8 @@ Use Case 17: View Mood Event
 |Primary Actor | participant |
 |Goal | participant can view a mood event |
 |Trigger | click profile button|
-|Pre-condition | 1.particiant should have a active account |
-| |2. paticipant should log in his or her account |
+|Pre-condition | 1.participant should have a active account |
+| |2. participant should log in his or her account |
 |Post-condition| show mood event list|
 | Basic Flow | 1.participant log in account |
 | |2. participant goes to main page |
@@ -318,10 +318,9 @@ Use Case 17: View Mood Event
 |Related requirement | 04.01.01 |
 
 
-
-Use Case 18: Like other users' mood
+Use Case 18: Like other users mood
  
-|Name | Like other users' mood |
+|Name | Like other users mood |
 | --- | --- |
 |Primary Actor | participant |
 |Goal | participant tries to show own love and like to other users' moods |
