@@ -250,7 +250,7 @@ Use Case 14: Follow other mood events
 | Goal | User can follow other people's most recent mood event |
 | Trigger | Click mood event history button |
 | Pre-condition | Participant successfully login |
-| Post-condition | Shows list of results |
+| Post-condition | the user receives the approval of the following request |
 | Basic Flow | 1. Participant click on start surfing button|
 | |2. Shows a list order by different filter methods |
 | |3. Participant can click one of mood event to see details |
@@ -267,7 +267,7 @@ User case 15: Filter mood following list
 | Primary Actor | Participant |
 | Goal | User can filter mood history of people followed |
 | Trigger | Click update filter button after making selection in the filter menu|
-| Pre-condition | Participant successfully login |
+| Pre-condition | Participant successfully login, and at least one follower in the following list |
 | Post-condition | Shows filtered moods according to selection|
 | Basic Flow | 1. Participant click on several filter options, including view last week, view event with mood, view event with keyword, and view by number of likes with the most likes coming in on the top. |
 | |2. Check-mark the boxes once option is clicked on|
@@ -370,5 +370,5 @@ Use case 20: Delete mood event
 | |4. Participant click on a specific mood to see its details, with the edit button and delete button next to it|
 | |5. Participant click on delete button in details | 
 | |6. Participant successfully deleted mood event.| 
-|Exceptions| Participant doesn't have any mood events to delete| 
+|Exceptions| Participant doesn't have any mood events to delete, error while deleting the mood.| 
 |Related requirement | US 01.06.01|
