@@ -331,8 +331,9 @@ Use Case 18: Like other users mood
 |Post-condition| user post like on other users' moods|
 | Basic Flow | 1.participant log in account |
 | |2. participant goes to main page |
-| |3. participant clicks specific mood he or she like |  
-| |4. participant clicks the "like" button in the mood |
+| |3. participant will see a list of moods in the main menu |
+| |4. participant clicks specific mood he or she like |  
+| |5. participant clicks the "like" button in the mood |
 | Exceptions |	Internet connection error|
 |Related requirement | "wow" |
 
