@@ -21,6 +21,8 @@ case 1: Sign Up
 | Related Requirement | US 03.01.01 |
 
  case 2: Sign In 
+    03.01.01
+
 
 | Name | Sign in |
 | --- | --- |
@@ -332,8 +334,8 @@ Use Case 18: Like other users mood
 | Basic Flow | 1.participant log in account |
 | |2. participant goes to main page |
 | |3. participant will see a list of moods in the main menu |
-| |4. participant clicks specific mood he or she like |  
-| |5. participant clicks the "like" button in the mood |
+| |4. participant clicks specific mood he or she like, revealing the details |  
+| |5. participant clicks the "like" button in the mood, located at bottom right |
 | Exceptions |	Internet connection error|
 |Related requirement | "wow" |
 
