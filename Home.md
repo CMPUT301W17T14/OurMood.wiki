@@ -11,7 +11,7 @@ Welcome to the OurMood wiki!
 5. [UML](https://github.com/CMPUT301W17T14/OurMood/wiki/UML)
 6. [External Library Ref](https://github.com/CMPUT301W17T14/OurMood/wiki/External-Library-Ref)
 7. [Reference](https://github.com/CMPUT301W17T14/OurMood/wiki/References)
-8. [Reuse statement]
+8. [Reuse statement](https://github.com/CMPUT301W17T14/OurMood/wiki/Reuse-Statement)
 <br/>
 <br/>
 
