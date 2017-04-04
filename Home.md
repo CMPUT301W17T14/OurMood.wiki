@@ -1,7 +1,7 @@
 Welcome to the OurMood wiki!
 ***
 
-our video: [Video](https://www.youtube.com/watch?v=0Bo_1Ot3Kh8&feature=youtu.be)
+our video: [Video](https://www.youtube.com/watch?v=hKGr-BP_Ibo&feature=youtu.be)
 
 
 1. [Requirements Specification](https://github.com/CMPUT301W17T14/OurMood/wiki/Requirements-Specification)
